@@ -1,0 +1,139 @@
+ body {
+     font-family: 'Segoe UI', sans-serif;
+     margin: 0;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     background: linear-gradient(120deg, #ffecd2, #fcb69f);
+     background-image: url(DS220100-4328-00-main-img-10_jpg.webp);
+ }
+ 
+ h1 {
+     color: #333;
+     text-shadow: 1px 1px 3px #fff;
+ }
+ 
+ .input-box {
+     background: rgba(255, 255, 255, 0.9);
+     padding: 15px;
+     border-radius: 12px;
+     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+     width: 90%;
+     max-width: 400px;
+     margin-bottom: 20px;
+ }
+ 
+ input,
+ button {
+     padding: 10px;
+     border-radius: 8px;
+     border: 1px solid #ccc;
+     font-size: 14px;
+ }
+ 
+ input:focus {
+     outline: 2px solid #0078d7;
+ }
+ 
+ button {
+     background: #0078d7;
+     color: white;
+     border: none;
+     cursor: pointer;
+     transition: 0.2s;
+     font-weight: bold;
+ }
+ 
+ button:hover {
+     border-radius: 20px;
+     border: 5px solid skyblue;
+     box-shadow: 0 0 40px#008cff;
+     background: #005fa3;
+     transform: scale(1.05);
+ }
+ 
+ #gallery {
+     display: grid;
+     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+     gap: 15px;
+     width: 90%;
+     max-width: 700px;
+ }
+ 
+ .card {
+     background: rgba(255, 255, 255, 0.95);
+     border-radius: 12px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+     overflow: hidden;
+     position: relative;
+     padding: 5px;
+     text-align: center;
+     transition: 0.3s;
+ }
+ 
+ .card:hover {
+     transform: scale(1.05);
+ }
+ 
+ .card img {
+     width: 100%;
+     height: auto;
+     max-height: 250px;
+     object-fit: contain;
+     border-radius: 8px;
+ }
+ 
+ .username {
+     margin-top: 5px;
+     font-size: 14px;
+     color: #555;
+     font-weight: 500;
+ }
+ 
+ .delete-btn {
+     position: absolute;
+     top: 5px;
+     right: 8px;
+     background: #ff4d4d;
+     border: none;
+     color: white;
+     border-radius: 50%;
+     width: 28px;
+     height: 28px;
+     font-size: 18px;
+     line-height: 22px;
+     cursor: pointer;
+ }
+ 
+ #msg {
+     position: fixed;
+     top: 10px;
+     background: #0078d7;
+     color: white;
+     padding: 10px 18px;
+     border-radius: 8px;
+     display: none;
+     z-index: 999;
+     font-weight: bold;
+ }
+ 
+ #progressContainer {
+     width: 100%;
+     background: #eee;
+     height: 20px;
+     border-radius: 10px;
+     margin-top: 10px;
+     display: none;
+ }
+ 
+ #progressBar {
+     height: 100%;
+     width: 0%;
+     background: #00c3ff;
+     border-radius: 10px;
+     transition: 0.2s;
+ }

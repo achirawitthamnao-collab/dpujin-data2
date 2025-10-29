@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Doujin ออม</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div id="msg"></div>
+    <h1>📸 Doujin ออม </h1>
+
+    <div id="loginBox" class="input-box">
+        <input type="text" id="nameInput" placeholder="ชื่อผู้ใช้" required />
+        <input type="password" id="passInput" placeholder="รหัสผ่าน (ใส่อะไรก็ได้)" />
+        <button id="loginBtn">เข้าสู่ระบบ</button>
+    </div>
+
+    <div class="input-box" id="uploadBox" style="display:none;">
+        <div id="userInfo"></div>
+        <input type="file" id="imageUpload" multiple accept="image/*" />
+        <input type="text" id="linkInput" placeholder="ใส่ลิงก์ http/https" />
+        <button id="addBtn">เพิ่มรูปขนาดจำกัด</button>
+        <button id="logoutBtn" style="background:#888;">ออกจากระบบ</button>
+        <div id="progressContainer">
+            <div id="progressBar"></div>
+        </div>
+    </div>
+
+    <div id="gallery"></div>
+
+    <script src="index.js">
+    </script>
+
+</body>
+
+</html>
